@@ -5,8 +5,7 @@ version navigateur de Subway Surfers avec les mouvements du corps détectés par
 une webcam. MediaPipe Pose repère les points du corps ; le programme transforme
 ensuite les gestes reconnus en touches fléchées.
 
-Pour un descriptif plus détaillé, prêt à être repris dans un document PDF,
-consultez [DESCRIPTION_PROJET.md](DESCRIPTION_PROJET.md).
+
 
 ## Fonctionnalités
 
@@ -26,18 +25,8 @@ consultez [DESCRIPTION_PROJET.md](DESCRIPTION_PROJET.md).
 
 Les dépendances Python du projet sont indiquées dans
 [requirements.txt](requirements.txt) : OpenCV, MediaPipe, NumPy et PyAutoGUI.
-Les autres paquets présents dans un environnement Python local ne sont pas
-tous nécessaires à ce projet.
 
-Dans la liste `pip list` fournie, les versions correspondantes sont MediaPipe
-0.10.21, NumPy 1.26.4 et PyAutoGUI 0.9.54. Deux distributions OpenCV y
-apparaissent (`opencv-python` 5.0.0.93 et `opencv-contrib-python` 4.11.0.86),
-alors que `requirements.txt` demande `opencv-python` en version 4.x. Il est
-préférable de recréer l’environnement avec les dépendances du fichier
-`requirements.txt` pour éviter ce décalage.
 
-Si MediaPipe ne peut pas être installé avec la version de Python utilisée,
-Python 3.12 (64 bits) est le repli recommandé.
 
 ## Installation
 
