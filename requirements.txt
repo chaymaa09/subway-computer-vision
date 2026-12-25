@@ -1,4 +1,4 @@
-opencv-python>=4.10,<5
+opencv-contrib-python>=4.11.0.86,<5
 mediapipe==0.10.21
-numpy>=1.26
+numpy>=1.26,<2
 pyautogui>=0.9.54
